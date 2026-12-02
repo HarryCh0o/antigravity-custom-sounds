@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#bg)"/>
+  <!-- Speaker body -->
+  <path d="M34 54h14l18-16v52L48 74H34a4 4 0 0 1-4-4V58a4 4 0 0 1 4-4z" fill="#FFFFFF"/>
+  <!-- Sound waves -->
+  <path d="M76 50a18 18 0 0 1 0 28" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+  <path d="M88 39a32 32 0 0 1 0 50" fill="none" stroke="#E0F2FE" stroke-width="6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "name": "antigravity-custom-sounds",
+  "displayName": "Custom Notification Sounds",
+  "version": "1.0.0",
+  "description": "Replace Antigravity's default notification sounds with custom WAV audio for conversation completion (Stop) and user choice prompts (ask_question).",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Test my custom completion and choice notification sounds",
+    "Replace my conversation-completed sound with a different WAV file",
+    "Add a separate notification sound when a task stops with an error"
+  ]
+}

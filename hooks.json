@@ -1,0 +1,23 @@
+{
+  "antigravity-custom-sounds": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "powershell -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -Command \"$i=[Console]::In.ReadToEnd();$r='';if($i){try{$r=($i|ConvertFrom-Json).terminationReason}catch{}};if($r -eq 'NO_TOOL_CALL' -or $r -eq ''){try{$p=(Resolve-Path '.\\sounds\\codex_notification.wav').Path;(New-Object Media.SoundPlayer $p).PlaySync()}catch{}};@{decision='stop'}|ConvertTo-Json -Compress\"",
+        "timeout": 10
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "ask_question|ask_user_question",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -Command \"$null=[Console]::In.ReadToEnd();try{$p=(Resolve-Path '.\\sounds\\cut2-request.wav').Path;(New-Object Media.SoundPlayer $p).PlaySync()}catch{};@{decision='allow'}|ConvertTo-Json -Compress\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
